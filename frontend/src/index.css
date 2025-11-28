@@ -1,0 +1,13 @@
+/* Reset default margins and make full screen usable */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* Optional: Make sure your content centers properly */
+* {
+  box-sizing: border-box;
+}
